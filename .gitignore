@@ -1,0 +1,19 @@
+# Vector databases (private)
+vector_db/
+chroma/
+
+# Env files
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[co]
+
+# Virtual environments
+.venv/
+venv/
+
+# Logs / OS files
+*.log
+.DS_Store

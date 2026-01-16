@@ -1,0 +1,36 @@
+# Core
+langchain
+openai
+langchain-openai
+langchain-community
+chromadb
+pydantic
+bs4
+requests
+pdfplumber
+python-dotenv
+
+# Backend / API
+fastapi
+uvicorn
+
+# Frontend / Dashboard
+streamlit
+
+# Analytics / Data
+pandas
+numpy
+plotly
+
+# Testing
+pytest
+pytest-cov
+
+# Optional / Scraping
+scrapy
+newspaper3k
+
+# Code quality
+ruff
+black
+mypy
